@@ -8,7 +8,7 @@
 #include <string.h>
 #include <unistd.h>
 
-#define SOCKET_PATH "../server/socket"
+#define SOCKET_PATH "socket"
 #define INPUT_SIZE 1024
 
 static int write_all(int fd, const char *data, size_t length)
